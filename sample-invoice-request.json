@@ -1,0 +1,31 @@
+{
+    "companyName": "Test Corporation",
+    "companyAddress": "123 Business Street, Suite 100, New York, NY 10001",
+    "companyPhone": "+1 (555) 123-4567",
+    "companyEmail": "billing@acmecorp.com",
+    "customerName": "John Doe",
+    "customerAddress": "456 Customer Avenue, Los Angeles, CA 90001",
+    "customerPhone": "+1 (555) 987-6543",
+    "customerEmail": "john.doe@email.com",
+    "invoiceNumber": "INV-2024-001",
+    "invoiceDate": "2024-11-19",
+    "dueDate": "2024-12-19",
+    "taxRate": 8.5,
+    "items": [
+        {
+            "description": "Web Development Services - 40 hours",
+            "quantity": 40,
+            "price": 150.00
+        },
+        {
+            "description": "UI/UX Design - 20 hours",
+            "quantity": 20,
+            "price": 120.00
+        },
+        {
+            "description": "Consulting Hours - 10 hours",
+            "quantity": 10,
+            "price": 200.00
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: htmltopdfconverter
+  freemarker:
+    template-loader-path: classpath:/templates/
+    suffix: .ftl
+    charset: UTF-8
+    cache: false
+    content-type: text/html
+
+server:
+  port: 8080
